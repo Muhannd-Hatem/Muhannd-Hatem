@@ -1,107 +1,24 @@
-<div align="center">
+# Muhannd Hatem
+Flutter Developer · Cairo, Egypt
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a1a&height=200&section=header&text=Muhannad%20Hatem&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
+## About
+I'm a Flutter developer and student, building cross-platform mobile apps with Dart. I learn through a structured course and practice by building apps.
 
-<h3>Flutter Mobile Developer • Clean Architecture Focused</h3>
+## Currently
+- Building an E-Commerce app (course-based) with Firebase Authentication, Cloud Firestore, and Bloc/Cubit
+- Studying Data Structures & Algorithms
+- Next on my path: REST API integration
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+Scalable+Mobile+Apps;Performance+Driven+UI;Structured+Flutter+Projects" />
+## Tech
+Flutter · Dart · OOP · Bloc & Cubit · Firebase · Git & GitHub
 
-</div>
+## Projects
+- [Food Delivery App](https://github.com/Muhannd-Hatem/food_delivery_app)
+- [Quiz App](https://github.com/Muhannd-Hatem/Quiz-App-Flutter-Course)
+- E-Commerce App (in progress)
 
----
+## Open to
+Flutter internships and trainee roles, in Egypt or remote.
 
-## 🧠 About Me
-
-Mobile developer specialized in Flutter.
-
-I focus on:
-
-- Structured project architecture  
-- Clean & maintainable code  
-- High performance UI  
-- Production-ready applications  
-
-I build systems — not just screens.
-
----
-
-## 🛠 Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode" />
-</p>
-
----
-
-## 🏗 Architecture Mindset
-
-
-✔ Separation of concerns  
-✔ Scalable structure  
-✔ Testable logic  
-
----
-
-## 📱 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 📦 E-Commerce App  
-Flutter + Firebase  
-- Auth  
-- Cart system  
-- API integration  
-
-</td>
-
-<td width="50%">
-
-### 📊 Task Manager  
-Clean Architecture  
-- Bloc/Cubit  
-- Local storage  
-- Structured modules  
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🐍 Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-## 🌍 Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINK">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<div align="center">
-
-Focused • Consistent • Building Real Mobile Systems
-
-</div>
+## Contact
+[LinkedIn](<حط رابط LinkedIn هنا>)
