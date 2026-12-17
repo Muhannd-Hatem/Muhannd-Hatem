@@ -1,24 +1,31 @@
-# Muhannd Hatem
-Flutter Developer · Cairo, Egypt
+<h1 align="center">Muhannd Hatem</h1>
+<p align="center"><b>Flutter Developer</b> · Cairo, Egypt</p>
 
-## About
+<p align="center">
+  <a href="حط_رابط_LinkedIn_هنا"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Trainee%20Roles-13B9FD?style=for-the-badge" />
+</p>
+
+---
+
+## 👋 About
 I'm a Flutter developer and student, building cross-platform mobile apps with Dart. I learn through a structured course and practice by building apps.
 
-## Currently
-- Building an E-Commerce app (course-based) with Firebase Authentication, Cloud Firestore, and Bloc/Cubit
-- Studying Data Structures & Algorithms
-- Next on my path: REST API integration
+## 🛠️ Tech
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode" />
+</p>
 
-## Tech
 Flutter · Dart · OOP · Bloc & Cubit · Firebase · Git & GitHub
 
-## Projects
-- [Food Delivery App](https://github.com/Muhannd-Hatem/food_delivery_app)
-- [Quiz App](https://github.com/Muhannd-Hatem/Quiz-App-Flutter-Course)
-- E-Commerce App (in progress)
+## 📱 Projects
+| Project | What it covers |
+|---|---|
+| [Food Delivery App](https://github.com/Muhannd-Hatem/food_delivery_app) | Food grid, favorites, details page with quantity counter, category filtering, custom themes |
+| [Quiz App](https://github.com/Muhannd-Hatem/Quiz-App-Flutter-Course) | Model-based questions, score calculation, quiz reset |
+| E-Commerce App *(in progress)* | Login/register, products, cart, favorites, checkout with Firebase Auth, Cloud Firestore, Bloc/Cubit |
 
-## Open to
-Flutter internships and trainee roles, in Egypt or remote.
-
-## Contact
-[LinkedIn](<حط رابط LinkedIn هنا>)
+## 🚀 Currently
+- Building an E-Commerce app (course-based)
+- Studying Data Structures & Algorithms
+- Next: REST API integration
